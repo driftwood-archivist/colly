@@ -20,7 +20,7 @@ import (
 	"net/url"
 	"sync/atomic"
 
-	"github.com/gocolly/colly/v2"
+	"github.com/driftwood-archivist/colly/v2"
 )
 
 type roundRobinSwitcher struct {

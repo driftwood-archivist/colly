@@ -3,8 +3,8 @@ package main
 import (
 	"fmt"
 
-	"github.com/gocolly/colly/v2"
-	"github.com/gocolly/colly/v2/debug"
+	"github.com/driftwood-archivist/colly/v2"
+	"github.com/driftwood-archivist/colly/v2/debug"
 )
 
 func main() {

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/gocolly/colly/v2"
+	"github.com/driftwood-archivist/colly/v2"
 )
 
 // Course stores information about a coursera course

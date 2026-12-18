@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"regexp"
 
-	"github.com/gocolly/colly/v2"
+	"github.com/driftwood-archivist/colly/v2"
 )
 
 func main() {

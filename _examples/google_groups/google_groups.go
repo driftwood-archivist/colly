@@ -7,7 +7,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/gocolly/colly/v2"
+	"github.com/driftwood-archivist/colly/v2"
 )
 
 // Mail is the container of a single e-mail

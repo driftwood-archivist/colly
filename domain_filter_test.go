@@ -21,7 +21,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gocolly/colly/v2"
+	"github.com/driftwood-archivist/colly/v2"
 )
 
 type domainFilterTransport func(*http.Request) (*http.Response, error)

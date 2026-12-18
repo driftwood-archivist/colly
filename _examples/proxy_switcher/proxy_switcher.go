@@ -4,8 +4,8 @@ import (
 	"bytes"
 	"log"
 
-	"github.com/gocolly/colly/v2"
-	"github.com/gocolly/colly/v2/proxy"
+	"github.com/driftwood-archivist/colly/v2"
+	"github.com/driftwood-archivist/colly/v2/proxy"
 )
 
 func main() {
